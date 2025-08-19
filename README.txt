@@ -1,5 +1,1 @@
-Group 2
-Jaden Hyatt, Kayla Cooper, Ria Mathew
-Jaden: 33.3% (SeriesImpl, Demo)
-Kayla: 33.3% (SeriesImpl, Demo)
-Ria: 33.3% (worked on SeriesImpl, SeriesGroupImpl, ExtraCredit)
+Project that works on the underlying structure of the Python library Pandas, but uses Series data structure  
